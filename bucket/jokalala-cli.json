@@ -1,22 +1,22 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Jokalala static code security analyzer CLI",
   "homepage": "https://jokalala.com",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.1/jokalala-0.4.1-win32-x64.zip",
+      "url": "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.2/jokalala-0.4.2-win32-x64.zip",
       "bin": [
         "jokalala.exe"
       ],
-      "hash": "558835746b02ad36b591d4c79e439d6d004f5cd23b848ba7e2a25f6e0c0a15e1"
+      "hash": "40298cb736580608fc14e546c17796860eeab2a4dac51ea02f97f8a66cb824ca"
     },
     "arm64": {
-      "url": "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.1/jokalala-0.4.1-win32-arm64.zip",
+      "url": "https://github.com/jkalala/jokalala-releases/releases/download/cli-v0.4.2/jokalala-0.4.2-win32-arm64.zip",
       "bin": [
         "jokalala.exe"
       ],
-      "hash": "045dda88284ba6d5e0ff40cfc8b64ef363e284bac67c8b77de9d9e6176e8dcb3"
+      "hash": "377c0fc82646c0e36d118ac275806c24c360dd4a404057a31b7ac49cea7a663e"
     }
   },
   "checkver": {
